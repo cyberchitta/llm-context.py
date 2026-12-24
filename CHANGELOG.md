@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.3] - 2026-12-24
+
+### Dependencies
+
+- Require `opentelemetry-api>=1.45.2`, an indirect dependency through `mcp`,
+  past two denial-of-service advisories in its trace-context parsing
+  (CVE-2026-126360 and CVE-2026-114603). `mcp` itself accepts 1.28.0 and later,
+  so an existing install could keep an affected version
+
 ## [0.7.2] - 2026-10-19
 
 ### Bug Fixes
