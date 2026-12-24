@@ -9,7 +9,7 @@
 
 ## Code Style Guidelines
 - Line Length: 100 characters max
-- Python Version: 3.10+, targeting 3.13
+- Python Version: 3.12+, developed on 3.15
 - Import Order: standard library, third-party, local (using isort)
 - Type Hints: Required, with `warn_return_any = true`
 - Error Handling: Use custom exceptions from `exceptions.py`

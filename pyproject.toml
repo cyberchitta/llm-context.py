@@ -6,7 +6,7 @@ authors = [
   { name = "restlessronin", email = "88921269+restlessronin@users.noreply.github.com" },
 ]
 readme = "README.md"
-requires-python = ">=3.15,<3.16"
+requires-python = ">=3.12"
 license = "Apache-2.0"
 keywords = ["llm", "ai", "context", "code", "clipboard", "chat"]
 classifiers = [
@@ -77,14 +77,14 @@ pythonpath = ["src"]
 filterwarnings = ["ignore::FutureWarning"]
 
 [tool.mypy]
-python_version = "3.15"
+python_version = "3.12"
 warn_return_any = true
 warn_unused_configs = true
 ignore_missing_imports = true
 
 [tool.ruff]
 line-length = 100
-target-version = "py315"
+target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
