@@ -10,6 +10,10 @@ All notable changes to this project will be documented in this file.
   past two denial-of-service advisories in its trace-context parsing
   (CVE-2026-126360 and CVE-2026-114603). `mcp` itself accepts 1.28.0 and later,
   so an existing install could keep an affected version
+- Raise the floors of two more indirect dependencies past their published
+  advisories: `starlette>=1.11.2` (CVE-2026-155725, CVE-2026-155940,
+  CVE-2026-156195, CVE-2026-152758) and `python-multipart>=0.0.36`
+  (CVE-2026-149228, CVE-2026-154331, CVE-2026-154999)
 
 ## [0.7.2] - 2026-10-19
 
