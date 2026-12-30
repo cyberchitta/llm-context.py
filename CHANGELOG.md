@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.4] - 2026-12-30
+
+### Dependencies
+
+- Require `httpx2>=2.18.4`, an indirect dependency through `mcp`, past a
+  denial-of-service advisory: a server that declares a `punycode` charset could
+  tie up the CPU while its response is decoded (CVE-2026-161138). 0.7.3 accepts
+  2.18.0 and later, so an existing install could keep an affected version
+
 ## [0.7.3] - 2026-12-24
 
 ### Dependencies
